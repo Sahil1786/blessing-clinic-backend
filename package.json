@@ -1,19 +1,19 @@
 {
   "name": "ecommerce-backend",
   "version": "1.0.0",
-  "main": "backend/app.js",
+  "main": "app.js",
   "scripts": {
-    "postinstall": "prisma generate --schema backend/prisma/schema.prisma",
-    "start": "node backend/app.js",
+    "postinstall": "prisma generate --schema prisma/schema.prisma",
+    "start": "node app.js",
     "admin": "npm --prefix frontend run dev",
-    "dev": "node --watch backend/app.js",
-    "routes": "node backend/scripts/listRoutes.js",
-    "prisma:generate": "prisma generate --schema backend/prisma/schema.prisma",
-    "prisma:validate": "prisma validate --schema backend/prisma/schema.prisma",
-    "db:check": "node backend/scripts/checkDatabase.js",
-    "db:push": "prisma db push --schema backend/prisma/schema.prisma",
-    "seed": "node backend/prisma/seed.js",
-    "studio": "npx prisma studio --schema backend/prisma/schema.prisma"
+    "dev": "node --watch app.js",
+    "routes": "node scripts/listRoutes.js",
+    "prisma:generate": "prisma generate --schema prisma/schema.prisma",
+    "prisma:validate": "prisma validate --schema prisma/schema.prisma",
+    "db:check": "node scripts/checkDatabase.js",
+    "db:push": "prisma db push --schema prisma/schema.prisma",
+    "seed": "node prisma/seed.js",
+    "studio": "npx prisma studio --schema prisma/schema.prisma"
   },
   "engines": {
     "node": ">=20"
